@@ -175,11 +175,23 @@ Run the full Pytest suite (database CRUD, analytics, IQR insights, CSV/Excel exp
 
 ## Application Screenshots
 
-*(Add captures from your live demo session in this section for portfolio presentation)*
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-- **Overview Dashboard**: KPI summary cards, spending trajectories, category donut chart, and budget progress bars.
-- **Analytics & Smart Insights**: Interactive 6-chart grid, IQR outlier ledger, and budget burn-rate recommendations.
-- **Trip & Expense Management**: Searchable trip cards, transaction filtering, and multi-sheet Excel reporting.
+### 2. Trip Management
+![Trips](screenshots/manager.png)
+
+### 3. Expense Management
+![Expenses](screenshots/plan.png)
+
+### 4. Analytics
+![Analytics](screenshots/history.png)
+
+### 5. summary
+![summary](screenshots/summary.png)
+
+### 6. report
+![report](screenshots/report.png)
 
 ---
 
