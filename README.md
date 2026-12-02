@@ -182,7 +182,7 @@ Run the full Pytest suite (database CRUD, analytics, IQR insights, CSV/Excel exp
 ![Trips](screenshots/manager.png)
 
 ### 3. Expense Management
-![Expenses](screenshots/plan.png)
+![Expense](screenshots/plan.png)
 
 ### 4. Analytics
 ![Analytics](screenshots/history.png)
