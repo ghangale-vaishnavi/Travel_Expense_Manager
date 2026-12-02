@@ -176,22 +176,22 @@ Run the full Pytest suite (database CRUD, analytics, IQR insights, CSV/Excel exp
 ## Application Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### 2. Trip Management
-![Trips](screenshots/manager.png)
+![Trips](manager.png)
 
 ### 3. Expense Management
-![Expense](screenshots/plan.png)
+![Expense](plan.png)
 
 ### 4. Analytics
-![Analytics](screenshots/history.png)
+![Analytics](history.png)
 
 ### 5. summary
-![summary](screenshots/summary.png)
+![summary](summary.png)
 
 ### 6. report
-![report](screenshots/report.png)
+![report](report.png)
 
 ---
 
